@@ -20,7 +20,7 @@ The idea, as features:
 | Exa, general | "convert a PDF book to a well-structured EPUB and check nothing was lost"; "comparing PDF text extraction accuracy against ground truth"; "PDF to EPUB conversion quality evaluation"; "Calibre PDF to EPUB heading detection alternative" | ~25 pages |
 | GitHub (`gh search repos`) | "pdf to epub" (by stars and by updated); "pdf epub verify"; "pdf book structure extraction font" | 24 repos; the last two phrasings found nothing |
 | Hacker News | "pdf to epub", "pdf epub conversion", "convert pdf ebook reflow", since 2022 | 2 relevant threads (37468080, 50966730) |
-| Reddit | r/ebooks, r/Calibre, r/kindle, r/datahoarder, r/LocalLLaMA; "pdf to epub", "convert pdf epub", "pdf epub conversion" | **Did not finish**: the archive query ran past 6 minutes without output. Not "nothing found". |
+| Reddit | r/ebooks, r/Calibre, r/kindle, r/datahoarder, r/LocalLLaMA; "pdf to epub", "convert pdf epub", "pdf epub conversion" | Finished late, after the archive timed out repeatedly. Three of the 15 searches got no data: r/ebooks and r/Calibre "pdf to epub", r/datahoarder "convert pdf epub". Two maker threads are relevant (below). |
 | PyPI | `pdf2epub3` | 1.1.0, 2026-12-17 |
 
 ## Found
@@ -110,6 +110,19 @@ Compared with ours:
 Failure modes it names: tables flattened, headings glued to paragraphs, merged list items. Its
 skill text treats a word check as necessary but not enough: "verify proves the words are there, but
 only looking shows wrong structure".
+
+### Reddit (read 2026-12-20)
+
+- r/kindle 1viv0bs, "Made a PDF to EPUB converter that actually handles scanned books (free, no
+  account)", score 466, 99 comments: a hosted, free tool. **Read** (top comments).
+  - Users tried it on textbooks and reported mangled math and broken images.
+  - Commenters asked where the code was, though the site said it was open source.
+  - Several called it LLM-built without disclosure, and one asked whether Calibre already does this.
+  - Lessons: demand is real, and trust (open code, privacy) matters to users as much as quality.
+- r/kindle 1rnfjic, "PDF to Epub Converter (i made one)", score 320, 112 comments: freepub.app.
+  **Read** (top comments). It renders each page to an image and packs them as a fixed-layout EPUB.
+  There is no reflow, and users were happy for scans. A different approach from ours: it keeps the
+  page's look but loses resizable text.
 
 ## Verdict
 
@@ -204,7 +217,7 @@ This is one book, so it is weak evidence. A decision to build should first score
 
 ## Still unknown
 
-- **Reddit:** the channel didn't finish, so practitioners' experience there is unchecked.
+- **Reddit:** three of the 15 searches got no data, after the archive timed out.
 - **pagefree in practice:** not run on our PDF. Its result on this book is unknown.
 - **The standalone checker:** whether a generic "any EPUB vs its PDF" checker exists outside
   GitHub. None turned up in these searches.
