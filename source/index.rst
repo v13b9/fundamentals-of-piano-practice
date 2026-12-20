@@ -15,8 +15,13 @@ temperaments, with instructions for tuning your own piano.
 This edition is the 3rd edition, converted from the author's free PDF; see
 :doc:`about`.
 
+Download it for an e-reader as
+`ePub <https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest/download/Fundamentals-of-Piano-Practice-3rd-edition.epub>`__
+or as
+`PDF <https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest/download/Fundamentals-of-Piano-Practice-3rd-edition.pdf>`__.
+
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
    about
    front-matter

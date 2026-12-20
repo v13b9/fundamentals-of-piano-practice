@@ -11,13 +11,20 @@ root_doc = "index"
 exclude_patterns = ["_build"]
 templates_path = []
 
-html_theme = "sphinx_rtd_theme"
+html_theme = "sphinx_book_theme"
 html_title = "Fundamentals of Piano Practice, 3rd edition"
 html_short_title = "Piano Practice"
-html_logo = "_static/img/cover.png"
 html_static_path = ["_static"]
-html_css_files = ["custom.css"]
-html_theme_options = {"navigation_depth": 3}
+html_theme_options = {
+    "repository_url": "https://github.com/v13b9/fundamentals-of-piano-practice",
+    "path_to_docs": "source",
+    "use_repository_button": True,
+    "use_issues_button": True,
+    "use_download_button": False,  # the page's .rst source is no use to a reader
+    "show_toc_level": 2,
+}
+# the theme's default sidebar also has a search field, duplicating the header's search
+html_sidebars = {"**": ["navbar-logo.html", "icon-links.html", "sbt-sidebar-nav.html"]}
 
 latex_documents = [
     ("index", "FundamentalsofPianoPractice.tex", "Fundamentals of Piano Practice", "Chuan C. Chang", "manual"),
