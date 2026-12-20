@@ -21,10 +21,17 @@ html_theme_options = {
     "use_repository_button": True,
     "use_issues_button": True,
     "use_download_button": False,  # the page's .rst source is no use to a reader
-    "show_toc_level": 2,
+    # No top navbar: in sphinx-book-theme 1.4.0 any navbar content stops the
+    # sidebar toggle buttons from working (upstream issues #935, #999; fixed in
+    # #1000, unreleased). Search stays in the sidebar and the page toolbar.
+    "navbar_start": [],
+    "navbar_center": [],
+    "navbar_end": [],
+    "navbar_persistent": [],
 }
-# the theme's default sidebar also has a search field, duplicating the header's search
-html_sidebars = {"**": ["navbar-logo.html", "icon-links.html", "sbt-sidebar-nav.html"]}
+# The general index would list only the glossary's abbreviations, which the
+# Abbreviations page already shows.
+html_use_index = False
 
 latex_documents = [
     ("index", "FundamentalsofPianoPractice.tex", "Fundamentals of Piano Practice", "Chuan C. Chang", "manual"),
@@ -33,6 +40,8 @@ latex_engine = "xelatex"
 latex_use_xindy = False
 latex_elements = {
     "papersize": "letterpaper",
+    "makeindex": "",  # no general index (see html_use_index)
+    "printindex": "",
     "releasename": "",
     # Times-like, as in the author's PDF; loaded by file name so no system fonts are needed
     "fontpkg": r"""\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular,
@@ -51,6 +60,7 @@ epub_cover = ("_static/img/cover.png", "")
 epub_show_urls = "no"
 epub_tocdepth = 3
 epub_exclude_files = ["search.html"]
+epub_use_index = False
 epub_css_files = ["epub.css"]
 
 # Sphinx backs up its own .buildinfo after a config change and the ePub builder then
