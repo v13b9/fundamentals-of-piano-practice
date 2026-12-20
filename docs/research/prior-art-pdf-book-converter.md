@@ -168,6 +168,40 @@ The verdict stays **Borrow parts**. Before building, a cheap step would answer t
 run pagefree, pdf2epub3 and calibre on this book's PDF and score each EPUB with our `verify.py`.
 If one scores as well as our converter, point others to it and keep ours for our own use.
 
+### Head-to-head on this book (2026-12-20)
+
+Each tool ran with its defaults on `pdf/FOPP3_2Single.pdf`:
+- calibre 9.21.0, `ebook-convert`;
+- pdf2epub3 1.1.0;
+- pagefree `b8c5482`, using the config its `survey` drafted, untuned (its Claude skill would tune it).
+
+They were scored with a tool-neutral scorer (`~/workspace/pdf-epub-compare/score.py`). It reads any
+EPUB by its spine and takes bold and italic from tags or CSS.
+
+| | ours | calibre | pdf2epub3 | pagefree |
+|---|---|---|---|---|
+| Words kept (of 114,948) | 100% (0 missing) | 99.99% (7) | 99.99% (14) | 100% (4) |
+| 5-word sequences kept | 100% | 99.92% | 99.33% | 99.98% |
+| Sections (86) as headings | 86, in order | 0 | 86, in order | 86, in order |
+| Sections in the e-reader's contents | 86 | 0 | 78 | 0 (one level only) |
+| Images (12) | 12 | 14 | 14 | 10 |
+| Internal links | 463, all resolve | 603, 600 resolve | none | 269, all resolve |
+| Paragraphs under 8 words | 6.6% | 13.6% | 3.6% | 3.2% |
+
+All five known paragraph starts in section (2) begin a paragraph in every EPUB.
+
+Reading:
+- On a clean, born-digital PDF like this one, keeping the text is solved: every tool keeps
+  essentially every word, in order.
+- The tools differ in structure. calibre gives a flat book with no headings and no contents
+  entries. pdf2epub3 finds the headings but drops all internal links and 8 contents entries.
+  pagefree untuned finds the headings, but its contents lists only the top level and it loses
+  2 images.
+- None of them tells the user any of this; we found it only with our own scorer.
+
+This is one book, so it is weak evidence. A decision to build should first score these tools on
+5–10 PDFs of different kinds: two-column, footnotes, tables, scanned with a text layer.
+
 ## Still unknown
 
 - **Reddit:** the channel didn't finish, so practitioners' experience there is unchecked.
