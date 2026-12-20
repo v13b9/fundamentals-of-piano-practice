@@ -18,7 +18,7 @@
 - **Layout:** one file per section, `chapterN/NN-slug.rst`; sections 51-58
   sit under `chapter1/examples/`; sections 82-86 (References, Book Reviews,
   Beyer, About the Author, Back Cover) are top-level files.
-- **Outputs:** HTML (Read the Docs theme), ePub (cover, ISBN 9781523287222,
+- **Outputs:** HTML (Read the Docs theme), ePub (cover, identifier `fundamentals-of-piano-practice-3e`,
   toc depth 3), PDF via LaTeX on Read the Docs.
 - **Abbreviations** become a Sphinx glossary, one entry per "XX = ..." item.
 - **Images** keep their width relative to the PDF's text width.

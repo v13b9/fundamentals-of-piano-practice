@@ -17,7 +17,6 @@ This edition is the 3rd edition, converted from the author's free PDF; see
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents
 
    about
    front-matter
@@ -32,6 +31,6 @@ This edition is the 3rd edition, converted from the author's free PDF; see
    about-the-author
    back-cover
 
-.. only:: html
+.. only:: builder_html
 
    * :ref:`search`

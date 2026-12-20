@@ -318,7 +318,7 @@ def resolve_links(events: list[Event]) -> dict[tuple[str, int], str]:
 # 3. reStructuredText rendering
 
 RST_SPECIAL = re.compile(r"([\\*`|_])")
-URL = re.compile(r"https?://[^\s\]\)]+[^\s\]\).,;:]")
+URL = re.compile(r"https?://[A-Za-z0-9][^\s\]\)]*[^\s\]\).,;:]")  # needs a host
 
 
 def esc(text: str) -> str:
@@ -326,6 +326,8 @@ def esc(text: str) -> str:
 
 
 def esc_with_urls(text: str) -> str:
+    # the PDF has "http:// www.vocalist.org.uk/..."; a bare "http://" would become a broken link
+    text = re.sub(r"(https?://) (?=[A-Za-z0-9])", r"\1", text)
     out, pos = [], 0
     for m in URL.finditer(text):
         out.append(esc(text[pos : m.start()]))
@@ -366,7 +368,7 @@ def render_para(e: Event, resolved: dict[tuple[str, int], str]) -> str:
         if link and link[0] == "page":
             label = resolved[(t, int(link[1]))]
             parts.append(f"{esc(lead)}\\ :ref:`{ref_text(core)} <{label}>`\\ {esc(trail)}")
-        elif link and link[0] == "uri" and str(link[1]).startswith(("http", "mailto")):
+        elif link and link[0] == "uri" and re.match(r"(https?://[A-Za-z0-9]|mailto:\S)", str(link[1])):
             parts.append(f"{lead}\\ `{ref_text(core)} <{link[1]}>`__\\ {trail}")
         elif st:
             mark = "*" if st == "i" else "**"
