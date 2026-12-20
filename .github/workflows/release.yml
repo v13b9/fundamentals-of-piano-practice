@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
-      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended tex-gyre fonts-freefont-otf
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-texgyre fonts-freefont-otf
       - run: uv sync --locked --no-dev
       - run: make epub
       - run: make pdf || { grep -h -A8 '^!' _build/latex/*.log; exit 1; }
