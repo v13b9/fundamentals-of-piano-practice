@@ -36,11 +36,16 @@ epub_title = "Fundamentals of Piano Practice, Third Edition"
 epub_author = "Chuan C. Chang"
 epub_publisher = "Chuan C. Chang"
 epub_copyright = copyright
-epub_identifier = "urn:isbn:9781523287222"
-epub_scheme = "ISBN"
-epub_uid = "fopp3"
+# Not the paperback's ISBN: this is a different edition of the text. Sphinx
+# writes epub_uid into toc.ncx, so the identifier must equal it.
+epub_uid = "fundamentals-of-piano-practice-3e"
+epub_identifier = epub_uid
 epub_cover = ("_static/img/cover.png", "")
 epub_show_urls = "no"
 epub_tocdepth = 3
 epub_exclude_files = ["search.html"]
 epub_css_files = ["epub.css"]
+
+# Sphinx backs up its own .buildinfo after a config change and the ePub builder then
+# warns about the unknown file; it is never part of the book.
+suppress_warnings = ["epub.unknown_project_files"]
