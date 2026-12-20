@@ -20,7 +20,15 @@
   Beyer, About the Author, Back Cover) are top-level files.
 - **Outputs:** HTML (Read the Docs theme), ePub (cover, ISBN 9781523287222,
   toc depth 3), PDF via LaTeX on Read the Docs.
-- **Fidelity check** (`tools/verify.py`): every word of 3+ letters in the PDF
-  must appear in the ePub as often as in the PDF, with at most 10 misses.
-  Known misses: two words split by bold inside the word ("Y**oungsters**",
-  "CG**G**"), which render correctly.
+- **Abbreviations** become a Sphinx glossary, one entry per "XX = ..." item.
+- **Images** keep their width relative to the PDF's text width.
+- **Fidelity check** (`tools/verify.py`, run by `scripts/check`): no PDF
+  word of 3+ letters missing from the ePub; per-section word order matches
+  (at most 10 tokens differ, the added "Title Page and Dedication" heading);
+  bold and italic word counts within 5% (italic titles that are also web
+  links render as plain links); sections (1)-(86) in order; all 12 images.
+  Inline tags join their neighbours, so a lost space after bold text fails.
+- **CI** (`.github/workflows/`): `checks.yml` runs `scripts/check` and
+  epubcheck 5.4.0 on every PR and push to main; `pages.yml` publishes the
+  HTML to GitHub Pages from main; `release.yml` attaches the ePub and the
+  XeLaTeX PDF to a GitHub release for each `v*` tag.

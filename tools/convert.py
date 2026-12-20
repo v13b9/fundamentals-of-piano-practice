@@ -28,7 +28,9 @@ LIGATURES = {
     "\ufb03": "ffi",
     "\ufb04": "ffl",
     "\u00a0": " ",
+    "\uffeb": "\u2192",  # halfwidth arrow, missing from most fonts
 }
+TEXT_WIDTH = 456  # points between the PDF's left (79) and right (535) margins
 SKIP_PAGES = {0, 3, 4, 5}  # cover (rendered as an image) and the printed contents
 BACK_MATTER = {
     82: "references",
@@ -76,6 +78,7 @@ class Event:
     number: int = 0
     runs: list[tuple[str, str, Link]] = field(default_factory=list)
     image: str = ""
+    width: int = 100  # percent of the text width, as in the PDF
     label: str = ""
 
 
@@ -148,7 +151,9 @@ def read_events(doc: pymupdf.Document, img_dir: Path) -> list[Event]:
                 img_count += 1
                 name = f"p{pno:03d}-{img_count}.png"
                 page.get_pixmap(clip=rect, dpi=200).save(img_dir / name)
-                events.append(Event("image", pno, rect.y0, image=name))
+                events.append(
+                    Event("image", pno, rect.y0, image=name, width=min(100, round(rect.width / TEXT_WIDTH * 100)))
+                )
                 prev_bottom = rect.y1
                 continue
 
@@ -170,7 +175,9 @@ def read_events(doc: pymupdf.Document, img_dir: Path) -> list[Event]:
                     num = CHAPTER_WORDS[pending_chapter]
                     events.append(Event("chapter", pno, top, f"Chapter {pending_chapter}: {text}", num))
                     pending_chapter = ""
-                elif text != "Beyer":  # page title inside section (84)
+                elif text == "Beyer":  # page title inside section (84)
+                    events.append(Event("sub", pno, top, text))
+                else:
                     events.append(Event("chapter", pno, top, titlecase(text)))
                 prev_bottom = bottom
                 continue
@@ -366,11 +373,17 @@ def render_para(e: Event, resolved: dict[tuple[str, int], str]) -> str:
             parts.append(f"{lead}\\ {mark}{esc(core)}{mark}\\ {trail}")
         else:
             parts.append(esc_with_urls(t))
-    s = re.sub(r"[ \t]+", " ", "".join(parts)).strip()
+    s = "".join(parts)
+    # "\ " (an escaped space, which renders as nothing) is only needed where
+    # inline markup touches a non-space character; next to a real space it
+    # would swallow that space when spaces are collapsed below.
+    s = re.sub(r"(?<!\\)\\ (?=\s)", "", s)
+    s = re.sub(r"(?<=\s)\\ ", "", s)
+    s = re.sub(r"[ \t]+", " ", s).strip()
     s = re.sub(r"^(\\ )+", "", s)
     s = re.sub(r"(\\ )+$", "", s)
     # text that would otherwise parse as a list, directive or section marker
-    if re.match(r"(\(?[0-9A-Za-z#]{1,8}[.)]\s|:\w|[-+*•]\s|\.\.\s|[=\-~^#*]{4,}$)", s):
+    if re.match(r"(\(?[0-9A-Za-z#]{1,8}[.)]\s|:(?!ref:`)\w|[-+*•]\s|\.\.\s|[=\-~^#*]{4,}$)", s):
         s = "\\" + s
     return s
 
@@ -438,11 +451,21 @@ def build_tree(events: list[Event], resolved: dict[tuple[str, int], str]) -> dic
         elif e.kind == "image":
             if e.label:
                 current.lines += [f".. _{e.label}:", ""]
-            current.lines += [f".. image:: /_static/img/{e.image}", "   :width: 100%", "   :alt: Figure", ""]
+            current.lines += [f".. image:: /_static/img/{e.image}", f"   :width: {e.width}%", "   :alt: Figure", ""]
         elif e.kind == "para":
             if e.label:
                 current.lines += [f".. _{e.label}:", ""]
-            current.lines += [render_para(e, resolved), ""]
+            text = render_para(e, resolved)
+            if current.path == "abbreviations" and re.match(r"[A-Z][A-Z-]* = ", text):
+                # "AP = Absolute Pitch, (17) ..." lines become glossary entries;
+                # some PDF lines hold two entries
+                if ".. glossary::" not in current.lines:
+                    current.lines += [".. glossary::", ""]
+                for entry in re.split(r"\s+(?=[A-Z][A-Z-]* = )", text):
+                    term, definition = entry.split(" = ", 1)
+                    current.lines += [f"   {term}", f"      {definition.strip()}", ""]
+            else:
+                current.lines += [text, ""]
     docs["__root__"] = Doc("index", children=[("", p) for p in root_children])
     return docs
 
@@ -463,14 +486,13 @@ def main() -> None:
     resolved = resolve_links(events)
     docs = build_tree(events, resolved)
 
-    root = docs.pop("__root__")
+    docs.pop("__root__")  # index.rst is hand-written
     for d in docs.values():
         base = d.path.rsplit("/", 1)[0] + "/" if "/" in d.path else ""
         lines = d.lines + (toctree(d.children, base, 1) if d.children else [])
         path = out / f"{d.path}.rst"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text("\n".join(lines).rstrip() + "\n")
-    (out / "_toc.txt").write_text("\n".join(p for _, p in root.children) + "\n")
 
     n_sections = sum(e.kind == "section" for e in events)
     n_links = sum(1 for e in events if e.kind == "para" for _, _, lk in merge_runs(e.runs) if lk)

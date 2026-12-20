@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Project checks. CHECK_FAST=1 runs only lint, format and types.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+uv run ruff check tools
+uv run ruff format --check tools
+uv run ty check tools
+[ "${CHECK_FAST:-}" = 1 ] && exit 0
+
+# The committed source/ must be what the converter produces from the PDF.
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+uv run python tools/convert.py pdf/FOPP3_2Single.pdf "$tmp/source" >/dev/null
+(cd "$tmp/source" && find . -name '*.rst' | sort) > "$tmp/generated.txt"
+while read -r f; do
+  cmp -s "$tmp/source/$f" "source/$f" || { echo "source/$f differs from tools/convert.py output; rerun make source" >&2; exit 1; }
+done < "$tmp/generated.txt"
+
+make html epub
+uv run python tools/verify.py pdf/FOPP3_2Single.pdf _build/epub/FundamentalsofPianoPractice.epub

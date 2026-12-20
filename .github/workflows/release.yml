@@ -1,0 +1,22 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended tex-gyre fonts-freefont-otf
+      - run: uv sync --locked
+      - run: make epub pdf
+      - run: |
+          mkdir dist
+          cp _build/epub/FundamentalsofPianoPractice.epub "dist/Fundamentals-of-Piano-Practice-3rd-edition.epub"
+          cp _build/latex/FundamentalsofPianoPractice.pdf "dist/Fundamentals-of-Piano-Practice-3rd-edition.pdf"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --title "$GITHUB_REF_NAME" --notes "Fundamentals of Piano Practice, 3rd edition (Chuan C. Chang), as ePub and PDF. Built from commit $GITHUB_SHA."

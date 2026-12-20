@@ -1,36 +1,36 @@
 Title Page and Dedication
 =========================
 
-**First Edition:**\ 1995, Colts Neck, NJ, USA; free download from 1999
+**First Edition:** 1995, Colts Neck, NJ, USA; free download from 1999
 
-`http://members.aol.com/chang8828 <http://members.aol.com/chang8828>`__\ (discontinued in 2008)
+`http://members.aol.com/chang8828 <http://members.aol.com/chang8828>`__ (discontinued in 2008)
 
-**Second Edition:**\ 2009, Tampa, FL, USA, free download
+**Second Edition:** 2009, Tampa, FL, USA, free download
 
-Booksurge (Amazon Publishing), \ `http://www.pianopractice.org/ <http://www.pianopractice.org/>`__\
+Booksurge (Amazon Publishing), `http://www.pianopractice.org/ <http://www.pianopractice.org/>`__\
 
 ISBN 1-4196-7859-0, ISBN 13: 978-1419678592
 
-**Third Edition:**\ July 28, 2016, Tampa, FL, USA, free download
+**Third Edition:** July 28, 2016, Tampa, FL, USA, free download
 
-CreateSpace (Amazon Publishing), \ `http://www.pianopractice.org/ <http://www.pianopractice.org/>`__\
+CreateSpace (Amazon Publishing), `http://www.pianopractice.org/ <http://www.pianopractice.org/>`__\
 
 ISBN13-978-1523287222, ISBN10-1523287225
 
 .. image:: /_static/img/p001-1.png
-   :width: 100%
+   :width: 46%
    :alt: Figure
 
 .. image:: /_static/img/p001-2.png
-   :width: 100%
+   :width: 40%
    :alt: Figure
 
 .. image:: /_static/img/p001-3.png
-   :width: 100%
+   :width: 47%
    :alt: Figure
 
 .. image:: /_static/img/p001-4.png
-   :width: 100%
+   :width: 43%
    :alt: Figure
 
 To my wife Merry
@@ -65,7 +65,7 @@ Chromatic Scale, Circle of Fifths, Temperaments, Tuning
 
 **Book Reviews**\
 
-`Testimonials <http://www.pianopractice.org/testimonials.pdf>`__\ (in web page below)
+`Testimonials <http://www.pianopractice.org/testimonials.pdf>`__ (in web page below)
 
 Copyright © 2016, copy permitted
 

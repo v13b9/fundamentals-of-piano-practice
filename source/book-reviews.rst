@@ -3,7 +3,7 @@
 (83) Book Reviews: General Comments
 ===================================
 
-In the last 100 years, the piano literature evolved from finger exercises to using the entire body, relaxation, and musical performance and, finally, to practice methods. Therefore, the older publications contain concepts that are now discredited. This does not mean that Mozart, Beethoven, Chopin, and Liszt didn't have proper technique; just that the literature recorded mostly their great performances but not what \ *we*\ had to do to succeed. The piano literature and pedagogy had been inadequate, up to around year 2,000. This explains why "talent" had been such a precious asset, because students had to teach themselves.
+In the last 100 years, the piano literature evolved from finger exercises to using the entire body, relaxation, and musical performance and, finally, to practice methods. Therefore, the older publications contain concepts that are now discredited. This does not mean that Mozart, Beethoven, Chopin, and Liszt didn't have proper technique; just that the literature recorded mostly their great performances but not what *we* had to do to succeed. The piano literature and pedagogy had been inadequate, up to around year 2,000. This explains why "talent" had been such a precious asset, because students had to teach themselves.
 
 There is universal agreement among the few teachers who teach the best practice methods that piano proficiency is not talent but a set of acquired skills. These teachers nucleated today's rapidly growing school of piano pedagogy based on efficient practice methods: knowledge is more important than talent for an overwhelming majority of pianists.
 
@@ -11,39 +11,39 @@ Almost every book deals with a subset of the same subjects. They treat the human
 
 A few discourage the use of "thumb under" for playing fast scales; however, thumb under is a valuable movement for some legato applications. Chopin preferred thumb under for its legato, but taught thumb over [\ :ref:`(30) Thumb Under, Thumb Over, Glissando Motion, Pivoting <sec-30>`\ ] where it was technically advantageous.
 
-The lack of bibliographies (references) in many books is a reflection of inadequate research and documentation. Each author in effect had to re-invent the wheel each time, or else, earlier publications weren't worth referencing. This is also reflected in the actual teaching methods. Piano teaching methods were basically handed down by word of mouth from teacher to student, reminiscent of the way in which tribal humans handed down their folklore and medical practices through generations. This basic flaw almost completely arrested the development of teaching methods and they remained unchanged for hundreds of years since Bach's time. Even scholarly works like Fink's has only a list of suggested reading material, and Sándor has no references whatsoever, an inexcusable omission that reflects the primitive nature of the literature on piano pedagogy. The numerous references and book reviews in Chang's FOPP book amply demonstrate how useful and \ *necessary*\ , references to previous works are. There is way too much useful information available for any one book, and certainly much more than any single super teacher could hope to learn.
+The lack of bibliographies (references) in many books is a reflection of inadequate research and documentation. Each author in effect had to re-invent the wheel each time, or else, earlier publications weren't worth referencing. This is also reflected in the actual teaching methods. Piano teaching methods were basically handed down by word of mouth from teacher to student, reminiscent of the way in which tribal humans handed down their folklore and medical practices through generations. This basic flaw almost completely arrested the development of teaching methods and they remained unchanged for hundreds of years since Bach's time. Even scholarly works like Fink's has only a list of suggested reading material, and Sándor has no references whatsoever, an inexcusable omission that reflects the primitive nature of the literature on piano pedagogy. The numerous references and book reviews in Chang's FOPP book amply demonstrate how useful and *necessary*\ , references to previous works are. There is way too much useful information available for any one book, and certainly much more than any single super teacher could hope to learn.
 
 Whiteside's book was widely acclaimed mostly because it was the first real attempt at a scientific approach to discovering the best practice methods. However, according to records of Chopin's teachings, most of her "discoveries" had been taught by Chopin, although Chopin's information was apparently not available to Whiteside. However, it may be more than a coincidence that Whiteside used Chopin's music most extensively in her teachings. Whiteside's book failed because, although she conducted experiments and documented the results, she did not use clear language, organize her results, and make any cause-and-effect analyses, etc., that are needed for scientific projects; she had not received sufficient scientific training or education. Nonetheless, her book was one of the best available at the time of its publication, a heroic effort.
 
-A large number of teachers claim to teach the Franz Liszt method [\ :ref:`(63) The Myth of Franz Listz's Teaching Methods <sec-63>`\ ], but there is only fragmentary and preciously little documentation of what that method is. There is abundant literature on where Liszt visited, whom he met, what he played, what magical feats of piano he performed, and whom he taught, but there is practically no record of what a student must do to acquire technique. Even Liszt was unable to analyze his technique; when asked to teach, he could only demonstrate on the piano. This is almost unbelievable because Liszt was the most famous teacher of his time, taught most of his life, and there are comments in the enormous literature on Liszt, that his teaching methods are some of the "most analyzed methods in the history of piano pedagogy". This demonstrates the lack of piano teaching knowledge in those days; the ability to play does not provide the knowledge to teach, even after a \ *lifetime*\ of teaching.
+A large number of teachers claim to teach the Franz Liszt method [\ :ref:`(63) The Myth of Franz Listz's Teaching Methods <sec-63>`\ ], but there is only fragmentary and preciously little documentation of what that method is. There is abundant literature on where Liszt visited, whom he met, what he played, what magical feats of piano he performed, and whom he taught, but there is practically no record of what a student must do to acquire technique. Even Liszt was unable to analyze his technique; when asked to teach, he could only demonstrate on the piano. This is almost unbelievable because Liszt was the most famous teacher of his time, taught most of his life, and there are comments in the enormous literature on Liszt, that his teaching methods are some of the "most analyzed methods in the history of piano pedagogy". This demonstrates the lack of piano teaching knowledge in those days; the ability to play does not provide the knowledge to teach, even after a *lifetime* of teaching.
 
 This book (FOPP) is the only one that provides the most complete set of practice methods for solving specific technique problems that should be taught at the beginner to intermediate stages. The other books deal mostly with "higher" levels of piano playing, but almost totally ignore the practice methods needed to get there. There are now books and internet sites that are starting to treat practice methods, a trend that should continue and finally enable practically every student to succeed.
 
-**MUST READ**\ Books & Videos (alphabetically): Cannel, Eigeldinger, Fink or Sándor, Fraser, Humphries, Neuhaus, Prokop, Richman and Lister-Sink (video). The recommendations are based on whether there is useful information on acquiring technique.
+**MUST READ** Books & Videos (alphabetically): Cannel, Eigeldinger, Fink or Sándor, Fraser, Humphries, Neuhaus, Prokop, Richman and Lister-Sink (video). The recommendations are based on whether there is useful information on acquiring technique.
 
 **Recommended books**\ : Macmillan, Neeley, Onishi, Richard, Scoggin.
 
-**Book Review Format:**\ Author, Title, Year of publication, number of Pages in book, and whether references are cited (bibliographies).
+**Book Review Format:** Author, Title, Year of publication, number of Pages in book, and whether references are cited (bibliographies).
 
 The references indicate how scholarly the book is. These reviews are not comprehensive; they are concerned mainly with relevance to acquiring piano technique and "irrelevant" material have been mostly ignored.
 
 .. _p234-1618:
 
-**Askenfelt, Anders, Ed.,**\ \ *Five Lectures on the Acoustics of the Piano*\ , Royal Institute of Technology Seminar, Stockholm, May 27, 1988. Five lecture on the Acoustics of the piano: Contents. A MUST READ if you really want to understand how the piano works.
+**Askenfelt, Anders, Ed.,** *Five Lectures on the Acoustics of the Piano*\ , Royal Institute of Technology Seminar, Stockholm, May 27, 1988. Five lecture on the Acoustics of the piano: Contents. A MUST READ if you really want to understand how the piano works.
 
 Some of the most advanced series of lectures on how the piano produces its sound. The Introduction gives the history of the piano and presents the terminology and background information needed to understand the lectures.
 
-The \ **first lecture**\ discusses piano design factors that influence tone and acoustical performance. Hammers, soundboards, case, plate, strings, tuning pins, and how they work together. Tuners tune the transverse vibrational modes of the string, but the longitudinal modes are fixed by the string and scale design and cannot be controlled by the tuner, yet have audible effects.
+The **first lecture** discusses piano design factors that influence tone and acoustical performance. Hammers, soundboards, case, plate, strings, tuning pins, and how they work together. Tuners tune the transverse vibrational modes of the string, but the longitudinal modes are fixed by the string and scale design and cannot be controlled by the tuner, yet have audible effects.
 
 .. _p235-1621:
 
-The \ **second lecture**\ focuses on the piano tone. The hammer shank has two bending modes, a \ **shank flex**\ mode and a faster vibrational mode. The first is caused by the rapid acceleration of the hammer, much like the flex of the golf club. The second is most pronounced when the hammer bounces back from the strings, but can also be excited on its way towards the strings. Clearly, the backcheck is an important tool the pianist can use to reduce or control these extraneous hammer motions, and thereby control the tone. The actual time dependent string motion is totally unlike the motion of vibrating strings shown in text books with fundamentals and harmonics that are integral fractional wavelengths that fit neatly between the fixed ends of the string. It is actually a set of traveling waves launched by the hammer towards the bridge and the agraffe. These travel so fast that the hammer is "stuck" on the strings for quite a few passes of these traveling waves back and forth, and it is the force of one of these waves hitting the hammer that eventually throws it back towards the backcheck. Then, how are the fundamentals and partials created? Simple - they are just the Fourier components of the traveling waves! In non-math terms, what this means is that the only traveling waves possible in this system are waves that have nodes at both ends because the strings are constrained by the fixed ends. The sustain and harmonic distribution are sensitive to the exact properties of the hammer, such as size, weight, shape, hardness, etc.
+The **second lecture** focuses on the piano tone. The hammer shank has two bending modes, a **shank flex** mode and a faster vibrational mode. The first is caused by the rapid acceleration of the hammer, much like the flex of the golf club. The second is most pronounced when the hammer bounces back from the strings, but can also be excited on its way towards the strings. Clearly, the backcheck is an important tool the pianist can use to reduce or control these extraneous hammer motions, and thereby control the tone. The actual time dependent string motion is totally unlike the motion of vibrating strings shown in text books with fundamentals and harmonics that are integral fractional wavelengths that fit neatly between the fixed ends of the string. It is actually a set of traveling waves launched by the hammer towards the bridge and the agraffe. These travel so fast that the hammer is "stuck" on the strings for quite a few passes of these traveling waves back and forth, and it is the force of one of these waves hitting the hammer that eventually throws it back towards the backcheck. Then, how are the fundamentals and partials created? Simple - they are just the Fourier components of the traveling waves! In non-math terms, what this means is that the only traveling waves possible in this system are waves that have nodes at both ends because the strings are constrained by the fixed ends. The sustain and harmonic distribution are sensitive to the exact properties of the hammer, such as size, weight, shape, hardness, etc.
 
 The strings transfer their vibrations to the soundboard (SB) via the bridge and the efficiency of this process can be determined by measuring the acoustical impedance match. This energy transfer is complicated by the resonances in the SB produced by its normal modes of vibration because the resonances produce peaks and valleys in the impedance/frequency curve. The efficiency of sound production is low at low frequency because the air can make an "end run" around the piano so that a compressive wave above the SB can cancel the vacuum underneath it when the SB is vibrating up (and vice versa when moving down). At high frequency, the SB vibrations create numerous small areas moving in opposite directions. Because of their proximity, compressed air in one area can cancel an adjacent vacuum area, resulting in less sound. This explains why a small increase in piano size can greatly increase sound production, especially for the low frequencies. These complications make it clear that matching the acoustical impedances across all the notes of the piano is a monumental task, and explains why good pianos are so expensive.
 
 The above is my attempt at a brief translation of highly technical material. My main purpose is to give the reader some idea of the contents of the lectures. Clearly, this web site contains very advanced educational material.
 
-**Bree, Malwine,**\ \ *The Leschetizky Method*\ , 1997 (1913), 92P, no references.
+**Bree, Malwine,** *The Leschetizky Method*\ , 1997 (1913), 92P, no references.
 
 Although this book appeared in 1997, it is a re-publication of 1913 material.
 
@@ -51,19 +51,19 @@ Teaching lineage: Beethoven-Czerny-Leschetizky-Bree.
 
 Book of exercises for developing technique, photos of finger positions. Advocates thumb under method. Hand position, finger independence exercises, scales, chords, touch, glissando, pedal, performance, etc., a relatively complete treatment. Good book to read after reading Chang (FOPP), shows fingering conventions, hints of HS practice and flat finger positions, and beginnings of TO motion.
 
-**Bruser, Madeline,**\ \ *The Art of Practicing*\ , 1997, 272P, references & suggested readings. \ `http://artofpracticing.com/ <http://artofpracticing.com/>`__\
+**Bruser, Madeline,** *The Art of Practicing*\ , 1997, 272P, references & suggested readings. `http://artofpracticing.com/ <http://artofpracticing.com/>`__\
 
 Based on starting with preparing the mind (meditation) and body (stretching exercises), then goes into some useful specifics of piano skills. The amount of piano instruction is unfortunately reduced by the parallel instructions for other instruments (mostly string and wind). Though physical exercise (calisthenics) is good, exercises such as scales are not helpful. Contains a small amount of useful information.
 
 .. _p236-1630:
 
-**Cannel, Ward, and Marx, Fred,**\ \ *How to play the piano despite years of lessons, What music is, and how to make it at home*\ , 239P., 1976, no references. MUST READ.
+**Cannel, Ward, and Marx, Fred,** *How to play the piano despite years of lessons, What music is, and how to make it at home*\ , 239P., 1976, no references. MUST READ.
 
 Starts by bashing misconceptions concerning talent, repeated exercises, superiority of classical music, etc., that prevent us from becoming musicians. Great book for beginners, starting with the most basic information, playing single note melodies, etc.
 
 You learn by playing melodies/songs from the very beginning. One hallmark of improvisations: no fingering instructions anywhere in entire book! Then basic chords (3 notes), then "skeletal arrangement", a universal scheme of RH melody and LH accompaniment that enables you to play almost anything. Then 4-note chords, rhythm (important!), arpeggios. Bolero (rhumba, beguine, calypso), tango, shuffle. Circle of 5ths and chord progressions: classical, romantic, impressionist, modern – very practical and useful. Play by ear, improvisation. How to end any piece. A well-designed sequence from very simple to more complex concepts, leading the reader along the simplest possible route. A supplement with 29 popular songs to practice with and learn from (guitar and organist markings, changing arrangements on the fly, making things more interesting, etc.). Full of easy-to-understand explanations of basic concepts and useful tricks. This book is not for those looking to acquire technique and play difficult (classical) material.
 
-**Cook, Charles,**\ \ *Playing the Piano for Pleasure, The Classic Guide to Improving Skills through Practice and Discipline*\ , Skyhorse Publishing, 2011, 187 P., no index, has list of "books consulted". Not Recommended
+**Cook, Charles,** *Playing the Piano for Pleasure, The Classic Guide to Improving Skills through Practice and Discipline*\ , Skyhorse Publishing, 2011, 187 P., no index, has list of "books consulted". Not Recommended
 
 The skimpy Table of Contents and lack of an index makes it almost impossible to find any specific topic in this book; suggest that you write notes (with page numbers) the first time you read through it. Some good advice mixed with some now discredited concepts. Read Chang (FOPP) before reading this so that you can distinguish the useful from the questionable advice. This is an update of a 1960 edition and reads like some newer ideas grafted onto old, incorrect beliefs. Mainly for adults, including beginners.
 
@@ -77,37 +77,37 @@ Some misguided advice: P. 113 - technique = exercises = scales + arpeggios + Han
 
 .. _p237-1639:
 
-**Cortot, Alfred,**\ \ *Rational principles of pianoforte technique*\ , Salabert Editions, 1930 (!), Paris, France, English translation; 102 P., Table of Contents (labeled "Index"), no bibliography or index. Not Recommended.
+**Cortot, Alfred,** *Rational principles of pianoforte technique*\ , Salabert Editions, 1930 (!), Paris, France, English translation; 102 P., Table of Contents (labeled "Index"), no bibliography or index. Not Recommended.
 
 The translation from French is horrible; reads like a translation produced by a computer translation software with no knowledge of piano terminology.
 
-**Bad:**\ The title is misleading because this book is just a book of exercises, reflecting on the lack of understanding concerning "exercises" almost a hundred years ago. It was written because, by the 1920s, there was effectively an infinity of exercises for piano students, presenting the dilemma "WHICH exercise to use?" Cortot decided to reduce this "infinity" to the smallest set possible, but still needed 102 pages. Obviously, it was written during the height of the exercise craze, before piano teachers began to realize (slowly - hasn't completely ended yet!) that exercises are mostly a waste of time, and have numerous disadvantages such as loss of musicality (Cortot was aware of this), development of brain laziness, loss of the understanding of efficient practice methods, etc.
+**Bad:** The title is misleading because this book is just a book of exercises, reflecting on the lack of understanding concerning "exercises" almost a hundred years ago. It was written because, by the 1920s, there was effectively an infinity of exercises for piano students, presenting the dilemma "WHICH exercise to use?" Cortot decided to reduce this "infinity" to the smallest set possible, but still needed 102 pages. Obviously, it was written during the height of the exercise craze, before piano teachers began to realize (slowly - hasn't completely ended yet!) that exercises are mostly a waste of time, and have numerous disadvantages such as loss of musicality (Cortot was aware of this), development of brain laziness, loss of the understanding of efficient practice methods, etc.
 
 This book is way out of date; it discusses Thumb Under (TU) as a newly discovered fingering compared to previous fingerings using only 4 fingers! There is no mention of Thumb Over (TO), which is unconscionable because Cortot's group of French pianists claimed to teach the "Franz Liszt Method" and a few pianists were already aware that Liszt used TO. Use of the thumb also leading to wider reaches (P. 60)!, even exceeding one octave!! Reads like the history of piano that is just emerging from the dark ages.
 
 Filled with "conventional" advice that are now obsolete: unusual, difficult fingering exercises that are almost never encountered, "don't be discouraged by monotony of repetitions", "exercise is not music" (P. 53), considers only finger, hand, & wrist motions (nothing else!), (P. 72) "no teaching here (practically all teaching/learning left to teachers & students)", Czerny, etc., are necessary, etc.
 
-**Good:**\ Describes method of sliding fingers from one note to next. Correct method of practice is soft play; one effective method is to touch the keys without depressing them. How to play 2 notes with the thumb. Good treatment of how to play glissando (wrist motion, black key gliss [P. 74-5]). There are 2 types of jumps, one skimming the keyboard surface, the other raising to shoulder height, because both are needed for hand crossing. Stresses the importance of repeat notes, and their relationships to tremolos and octaves. Good descriptions of wrist and finger motions.
+**Good:** Describes method of sliding fingers from one note to next. Correct method of practice is soft play; one effective method is to touch the keys without depressing them. How to play 2 notes with the thumb. Good treatment of how to play glissando (wrist motion, black key gliss [P. 74-5]). There are 2 types of jumps, one skimming the keyboard surface, the other raising to shoulder height, because both are needed for hand crossing. Stresses the importance of repeat notes, and their relationships to tremolos and octaves. Good descriptions of wrist and finger motions.
 
 .. _p238-1645:
 
-**Eigeldinger, Jean-Jacques,**\ \ *Chopin, pianist and teacher as seen by his pupils*\ . 1986, 324P, bibliography. A MUST READ.
+**Eigeldinger, Jean-Jacques,** *Chopin, pianist and teacher as seen by his pupils*\ . 1986, 324P, bibliography. A MUST READ.
 
 The most scholarly and complete compilation of relevant material on Chopin concerning teaching, technique, interpretation, and history. Because of a lack of direct documentation in Chopin's time, practically all the material is anecdotal. Yet the accuracy seems unquestionable because of the exhaustive documentation, lack of any detectable bias, and the obvious fact that such deep understanding of piano could only have come from Chopin himself - the results are in uncanny agreement with the best teaching material available today. Eigeldinger has arranged the subjects into helpful groupings (technique, interpretation, quotes, annotated scores, fingerings, and Chopin's style). I certainly wish that there were more on practice methods but most of Chopin's teachings were lost because of lack of documentation.
 
 The technical teachings are presented concisely on pages 23-64. These teachings are in almost complete agreement with those of all the best sources, from Liszt and Whiteside to Fink, Sándor, Suzuki, and this book (Chang, FOPP). The presentation is in stark contrast to Whiteside; here it is authoritative (Whiteside sometimes retracts her own findings), brief (only 41 pages compared to 350 pages for Whiteside!), organized, and clear, while covering a similar range of topics. The second part, pages 65-89, covers interpretation and therefore contains much less information on technique, but is just as informative as the first section. It touches (very!) briefly on how to interpret each of his major compositions. The remaining 200 pages are dedicated to documentation, illustrations, Chopin's annotations on his own compositions and fingerings, and a 10 page "sketch" of basic material to teach beginners.
 
-**Technique:**\ Chopin was self-taught; there is little known about how he learned when young except that he was taught by his mother, an accomplished pianist. Chopin didn't believe in drills and exercises (he recommended no more than 3 hr practice/day). Chopin's methods are not as contrary to Liszt's as they might appear at first, although Liszt frequently practiced over 10 hours a day and recommended exercises "to exhaustion". Chopin, like Liszt, wrote etudes; these and Liszt's "exercises" were not mindless repetitions but specific methods of technique acquisition, based on music.
+**Technique:** Chopin was self-taught; there is little known about how he learned when young except that he was taught by his mother, an accomplished pianist. Chopin didn't believe in drills and exercises (he recommended no more than 3 hr practice/day). Chopin's methods are not as contrary to Liszt's as they might appear at first, although Liszt frequently practiced over 10 hours a day and recommended exercises "to exhaustion". Chopin, like Liszt, wrote etudes; these and Liszt's "exercises" were not mindless repetitions but specific methods of technique acquisition, based on music.
 
 Learn to make music before learning technique. The whole body must be involved, and use of arm weight is a key element of technique. He taught thumb over (especially when the passed note is black) as well as thumb under, and allowed any finger to roll over any other whenever it was advantageous - the thumb was not unique and had to be "free". However, every finger was different. Thumb over (as well as other fingers) was especially useful in double chromatic scales (thirds, etc.). To Chopin, the piano had to speak and sing; to Liszt, it was an orchestra. Since C major scale is more difficult, he used B major to teach relaxation and legato. It is easier to start learning scales staccato, to avoid the difficult legato problems but he always came back to his specialty - legato. Wide arpeggios require a supple hand more than a wide reach. Rubato is one in which the rhythm is strictly held while time is borrowed and returned in the melody. [My opinion is that this definition is often misquoted and misunderstood; just because he said that a few times, it does not mean that he applied it to everything. This definition of rubato applied specifically to the situation in which the RH plays rubato while the LH keeps strict time. Chopin certainly also allowed that rubato was a freedom from strict tempo for the sake of expression.] Chopin preferred the Pleyel, a piano with very light action. His music is definitely harder to play on modern instruments, especially the pianissimo and legato.
 
-**Elson, Margaret,**\ \ *Passionate Practice*\ , 2002, 108P., a few references.
+**Elson, Margaret,** *Passionate Practice*\ , 2002, 108P., a few references.
 
 Written from the point of view of a psychologist. Contains precious little advice on technical development and practice methods. Has a nice treatment of mental visualization (see Mental Play in Chang, FOPP). Useful for those who commit psychological mistakes (who doesn't?), and covers the correct/wrong mental approaches and environmental factors from practice to performance. Good for starting students not familiar with daily requirements of pianists or those with no performing experience. Art and psychology can be surprisingly close –"artist type" readers may enjoy this short book.
 
 .. _p239-1652:
 
-**Fink, Seymour,**\ \ *Mastering Piano Technique*\ , 1992, 187P., excellent list of suggested reading; can purchase companion video. MUST READ this or Sándor.
+**Fink, Seymour,** *Mastering Piano Technique*\ , 1992, 187P., excellent list of suggested reading; can purchase companion video. MUST READ this or Sándor.
 
 Most scholarly of all books listed here, as befits the work of a university professor. Scientific treatise using correct terminology (in contrast to Whiteside who invented her own language), easy to understand, starts with human anatomy and its relation to the piano, followed by a list of movements involved in playing, including the pedal. Scale must not be played thumb under, but thumb under is an important movement (P. 115). Illustrates each movement and the corresponding piano exercises. Good description of gravity drop. Strictly mechanical approach, but this book emphasizes production of richer tone and playing with emotion. The motions are difficult to decipher from diagrams, making it desirable to purchase the video. You must read either Fink or Sándor; preferably both since they approach similar subjects from different points of view. Some readers may love one and hate the other. Fink is based on exercises, Sándor is based more on examples from classical compositions.
 
@@ -115,13 +115,13 @@ The first half is a treatment of all the basic motions and exercises for these m
 
 .. _p239-1655:
 
-**Fraser, Alan,**\ \ *The Craft of Piano Playing*\ , 2003, 431P., bibliography. A MUST READ; more informative than Fink or Sándor.
+**Fraser, Alan,** *The Craft of Piano Playing*\ , 2003, 431P., bibliography. A MUST READ; more informative than Fink or Sándor.
 
 Contains an incredible amount of information, some of which are the most advanced that you can find anywhere; however, the book lacks organization, leaving you to pick up the nuggets as he throws them out. The materials are extremely broad-based, taking teachings from Feldenkrais to awareness training and Tai Chi Chuan to Chi-Gung, but clearly from a well educated concert pianist/composer. The most useful are precise instructions on specific technical material: Chopin's glissando motion (finger "split"), the amount of note over-lap in legato, playing with sides of fingers, interpretation errors in otherwise useful concepts such as arm weight, correct use of thumb, chord attack type exercises, octaves, fortissimo, developing extensor muscles, uses of forearm rotation, musicality: rhythm-phrasing-orchestration, etc. The only weakness I found was that he comes so awfully close to the ultimate truth, but doesn't quite get there – there is still room for improvement, and the reader should research these advanced areas (in other references) where even newer ideas may be hiding.
 
 .. _p240-1657:
 
-**Gieseking, Walter, and Leimer, Karl,**\ \ *Piano Technique*\ , 2 books in one, 1972, no references. Teaching lineage: Leimer-Gieseking.
+**Gieseking, Walter, and Leimer, Karl,** *Piano Technique*\ , 2 books in one, 1972, no references. Teaching lineage: Leimer-Gieseking.
 
 First book: Gieseking, 77P. Importance of listening, "whole body" method (a la arm weight school), concentration, precise practice, attention to detail. Excellent treatment of how to analyze a composition for practicing and memorizing. This book is representative of most books written by these great performers. Typical advice on technique is, "Concentration, precise practice, and attention to detail will automatically lead to technique" or "Use your ear" or "All notes of a chord must sound together" without any advice on how to actually acquire such skills.
 
@@ -129,23 +129,23 @@ Takes you through how to practice Bach's Invention in C major (#1), Three Part I
 
 Second book: Leimer, 56P., no references. Importance of rhythm, counting, accurate timing, phrasing. Excellent section on pedaling. Contains some specific information that is difficult to find elsewhere.
 
-**Green, Barry, and Gallwey, Timothy,**\ \ *The Inner Game of Music*\ , 1986, 225P., no references.
+**Green, Barry, and Gallwey, Timothy,** *The Inner Game of Music*\ , 1986, 225P., no references.
 
 Mental approach to music; relaxation, awareness, trust. Almost no technical piano playing instruction. Only for those who think that mental attitude is the key to playing piano. Those interested in specific instructions for practice will find little useful information.
 
 .. _p240-1663:
 
-**Hinson, Maurice,**\ \ *Guide to the Pianist's Repertoire*\ , 2000, 933P., huge bibliography.
+**Hinson, Maurice,** *Guide to the Pianist's Repertoire*\ , 2000, 933P., huge bibliography.
 
 Very complete compilation of piano compositions, with brief descriptions of important information/characteristics of each, degree of difficulty, availability of music scores, useful references for each composition, etc. Main part is "Composers: solo works in Various Editions", then many useful groupings: Anthologies and Collections (by nationality, contemporary, Bach family, etc), Recital programs by Rubinstein, Busoni, and Gabrilowitsch, and special indexes (Black Composers, Women Composers, by Nationality, etc.).
 
-**Hofman, Josef,**\ \ *Piano Playing, With Piano Questions Answered*\ , 1909, 183P., no references. Teaching lineage: Moszkowki, Rubinstein.
+**Hofman, Josef,** *Piano Playing, With Piano Questions Answered*\ , 1909, 183P., no references. Teaching lineage: Moszkowki, Rubinstein.
 
 The first half deals with very useful general rules and the second half is in question and answer form. Most of the book discusses general concepts; not much detailed technical instruction. Not an essential book for technique, but makes interesting reading.
 
 .. _p241-1667:
 
-**Humphries, Carl,**\ \ *The Piano Handbook*\ , Backbeat Books, San Francisco, CA, 2002, no references or index, 290 pages, and CD of lesson pieces; wire bound so that it can be placed flat on the music stand. MUST READ
+**Humphries, Carl,** *The Piano Handbook*\ , Backbeat Books, San Francisco, CA, 2002, no references or index, 290 pages, and CD of lesson pieces; wire bound so that it can be placed flat on the music stand. MUST READ
 
 The most comprehensive book on learning the piano, from beginner to intermediate levels, covering all the genres from classic to contemporary. For more details, go to the Amazon page and read the Table of Contents and Preface. The Table of Contents does not list the beginning chapter on "The Story of the Piano" (30 pages of history with beautiful photos) and the final "Reference" section (30 pages!) on buying/maintaining pianos, musical terms, repertoire guide, listening guide, and recommended reading. Each lesson is complete with sheet music and some instructions on how to practice and details of interpretation, musical nomenclature/structure, theory, and basics.
 
@@ -153,13 +153,13 @@ The biggest drawback of this book, like practically every book on piano, is the 
 
 The book treats every genre equally: Bach Invention on P. 214 and ragtime (Joplin's Entertainer) on the next page! – a very musically healthy approach appropriate for today's students. This is a great companion to Chang because: it covers beginner material, provides a complete piano education, explores most genres of music, and offers numerous suggestions for music to learn. Great value for the price, and a book that comes closest to getting a super teacher.
 
-**Lhevine, Josef,**\ \ *Basic Principles in Piano Playing*\ , 1972, 48P., no references.
+**Lhevine, Josef,** *Basic Principles in Piano Playing*\ , 1972, 48P., no references.
 
 Excellent treatment of how to produce good tone. Brief discussions of: basic knowledge of keys, scales, etc., rhythm, ear training, soft & loud, accuracy, staccato, legato, memorizing, practice time, velocity, pedal. Mostly superficial -- book is too short. Good general summary, but lacks specific details and does not contain material you cannot find elsewhere.
 
 .. _p241-1673:
 
-**Levitin, Daniel J.,**\ \ *This is Your Brain on Music*\ , Dutton, NY. NY., 2006, 314P., bibliography, index.
+**Levitin, Daniel J.,** *This is Your Brain on Music*\ , Dutton, NY. NY., 2006, 314P., bibliography, index.
 
 General: This book is characterized by the words: definitions, classifications, science, errors, and statistical/illustrative details, as explained below; overall, a good start in the neuroscience of music, but the difficulty of the subject matter (the human brain which is mostly not understood) is painfully obvious.
 
@@ -179,25 +179,25 @@ The last section deals with effects of music from before birth, through childhoo
 
 Levitin studied music at a time when the "intuitive" methods [\ :ref:`(1) Practice Routines, the Intuitive Method <sec-1>`\ ] were prevalent. This book is a strange hybrid of a scientist and a musician who had not completely grown out of the old, intuitive school of music. This demonstrates the unbelievable brain washing power of the intuitive teachings.
 
-**Lister-Sink, Barbara (Video),**\ \ *"Freeing The Caged Bird"*\ , video, 150 min., 1996, Wingsound, Winston-Salem, NC. MUST VIEW
+**Lister-Sink, Barbara (Video),** *"Freeing The Caged Bird"*\ , video, 150 min., 1996, Wingsound, Winston-Salem, NC. MUST VIEW
 
 Readers of piano books often want to see videos of the actual playing; well, here it is, professionally produced. The teachings are based on the Alexander Method; discusses finger, hand, arm, body, motions and bench positions. Covers relaxation, gravity drop, basic piano stroke, flat finger vs. curled finger, scales, arpeggios, etc. Tension free (effortless) play, avoiding or recovering from injury, kinesthetic awareness and listening to your own music. Training program for relaxation and technique: methods/exercises/tests for stress release, HS/ segmental practice, sight reading, etc. List of bad habits: heavy arms, lifting elbows outward, raising shoulders, unnecessary body motions, curled fingers, collapsed wrist, etc. Piano is a set of skills, not talent. Complex tasks consist of simple steps; start from simplest steps, don't advance to next step until previous is completely mastered. Though not explicitly discussed, you can see TO ("thumb over") in fast passages, students practicing TU, and parallel set type practice, flexible fingers, etc. If you just watch this video without preparation, you will miss a lot; however, if you read Chang (FOPP), etc., every clip will teach you many things.
 
-**Lloyd, Norman,**\ \ *The Golden Encyclopedia of Music*\ , Golden Press, NY, 1968.
+**Lloyd, Norman,** *The Golden Encyclopedia of Music*\ , Golden Press, NY, 1968.
 
 A handy music encyclopedia where you can find just about everything in one place.
 
-**Macmillan, Jenny,**\ \ *Successful Practising: A Handbook for Pupils, Parents, and Music Teachers*\ , Jenny Macmillan, Cambridge, 2010, 103P., excellent index, list of additional reading material, and references - a professional quality teaching manual. Recommended
+**Macmillan, Jenny,** *Successful Practising: A Handbook for Pupils, Parents, and Music Teachers*\ , Jenny Macmillan, Cambridge, 2010, 103P., excellent index, list of additional reading material, and references - a professional quality teaching manual. Recommended
 
 An organized and structured textbook for learning piano, based on Project Management principles (and therefore has applicability not only to other instruments but also any project in general). A fairly comprehensive treatment of practice methods, including segmental and hands separate practice, outlining, Mental Play, performance preparation, etc. Suggestions for practice methods/planning for students, parents, and teachers.
 
 .. _p244-1689:
 
-**Mark, Thomas,**\ \ *What Every Pianist Needs To Know About The Body*\ , 2003, 155P., can purchase companion video; no references or index but has 8 suggested reading material.
+**Mark, Thomas,** *What Every Pianist Needs To Know About The Body*\ , 2003, 155P., can purchase companion video; no references or index but has 8 suggested reading material.
 
 One of best treatments of human anatomy and its relation to piano playing (actually any keyboard), with section for organists and injury/recovery; scholarly and medically/ scientifically/technically accurate. Book is not about technique but about preparing the body/ arm/hand for technique and covers discussions on practically every bone/muscle from head to toe. Also has numerous discussions on correct/wrong ways to play, such as proper thumb motions that agree with promoters of "thumb over", dangers of curled fingers (debunks belief that flat fingers cause injury), need for acceleration during key drop, importance of the tactile awareness of the front finger pad, etc.
 
-**Mathieu, W. A.,**\ \ *Harmonic Experience*\ , 1997, 563P., bibliography, extensively indexed.
+**Mathieu, W. A.,** *Harmonic Experience*\ , 1997, 563P., bibliography, extensively indexed.
 
 An advanced book on the experience of harmony; I don't have the music theory education to truly evaluate this book, but will review it from the point of view of an amateur pianist curious about harmony. It starts with the just intonations: unison, octave, fifths, etc., and their relationships to primes 1,2,3,5,& 7. The harmonies are actually experienced by singing over a drone, such as the Indian tamboura. Then reviews the concept of a lattice of notes for tracking harmony, and then the scales, from Lydian through Phrygian. An interesting observation is how the 7th partial used in blues music fits into this scheme.
 
@@ -211,15 +211,15 @@ Flaws and Limits of the Theory: . . . . Anyone can create a subjective tautology
 
 .. _p245-1697:
 
-I certainly agree with that; this is not a conventional textbook on harmony for the beginner; for that, see \ :ref:`Cannel <p236-1630>`\ , \ :ref:`Neely <p245-1698>`\ , \ :ref:`Sabatella <p247-1715>`\ .
+I certainly agree with that; this is not a conventional textbook on harmony for the beginner; for that, see :ref:`Cannel <p236-1630>`\ , :ref:`Neely <p245-1698>`\ , :ref:`Sabatella <p247-1715>`\ .
 
 .. _p245-1698:
 
-**Neely, Blake,**\ \ *How to Play from a Fake Book*\ , 87P., 1999; no references, but has a good list of fake books. Recommended.
+**Neely, Blake,** *How to Play from a Fake Book*\ , 87P., 1999; no references, but has a good list of fake books. Recommended.
 
 Excellent starter book; fake books are easy because you don't need to learn chord progressions – they are indicated on the music, so you won't learn about the circle of fifths here. However, you must know scales and chords well; fake books are all about the accompaniments – the LH. Starts very easily, playing only one note with the LH (while RH plays single note melodies), then 5ths, and 3-note chords. Then progresses through all the useful chords, chord symbols, how to make things sound better, etc. From the beginning, each concept is illustrated by actually playing a song (60 in all). Inversions, common-tone voicing, arpeggios, major/minor chords, dominant 7th, augmented, diminished, larger chords, etc. Major faults are: no fingering instructions, almost no discussion of rhythm. Has complete list of: chord symbols and their notes, all scales & key signatures. It is a hallmark of improvisations that fingerings are not marked so that you develop your own as the need arises.
 
-**Neuhaus, Heinrich,**\ \ *The Art of Piano Playing*\ , Kahn & Averill, London, 1993, 240P., index of pianists mentioned in the book, no references. A MUST READ.
+**Neuhaus, Heinrich,** *The Art of Piano Playing*\ , Kahn & Averill, London, 1993, 240P., index of pianists mentioned in the book, no references. A MUST READ.
 
 One of the best ways to see what one type of the "Russian School of Piano" is like (the "Russian School" is quite diverse because, historically, nothing in piano was well organized). Full of detailed descriptions of how to deal with advanced technical situations that can not be found in Chang (FOPP). However, in order to fully appreciate the benefits and pitfalls of Neuhaus, you should read Chang first, as Neuhaus rarely defines anything, there is no organizational structure in the book, and is written in the "artsy" style, an intuitive approach, but mostly in a good way: the established culture of the Russian School has built in some protections from the most obvious pitfalls.
 
@@ -229,7 +229,7 @@ He also makes fantabulous claims about what he can teach, but then follows with 
 
 I will not go into the numerous gems in this book -- there are too many of them. It is far from a scientific approach (which some may prefer because these are the very topics artists struggle with, spoken in their own language), but is densely packed with anecdotes and pointers from a lifetime of experience at the highest level of pianism. P. 16: "As for the piano, I was left to my own devices practically from the age of twelve" in spite of the fact that both of his parents were piano teachers. Beginners reading his book may feel the same way; he was never completely freed from the intuitive approach, from his youth to his death in 1964 (and including this book); but Russian culture based on dedication gained him world respect.
 
-**Onishi, Aiko,**\ \ *Pianism*\ , Anima Press, 1996, 124P., index, no references; originally published in Japanese as "Approach to Pianism", Zen-On Press. Recommended.
+**Onishi, Aiko,** *Pianism*\ , Anima Press, 1996, 124P., index, no references; originally published in Japanese as "Approach to Pianism", Zen-On Press. Recommended.
 
 Tone (single note, etc.), technique, melody and harmony, interpretational expressions, exercises (stretching, finger lifting), learning new pieces, memory, imagery (of musical emotions), performing, teaching, pianistic analysis using Chopin, Debussy, Ravel. A compendium of correct methods by a well educated teacher.
 
@@ -237,33 +237,33 @@ Has clear discussions of Thumb Over (P. 27), use of Parallel Sets for practicing
 
 .. _p246-1708:
 
-**Prokop, Richard,**\ \ *Piano Power, a Breakthrough Approach to Improving your Technique*\ , 1999, 108P., a few references. A MUST READ; you will see the same concepts in Chang (FOPP), but from a different person, providing independent confirmation.
+**Prokop, Richard,** *Piano Power, a Breakthrough Approach to Improving your Technique*\ , 1999, 108P., a few references. A MUST READ; you will see the same concepts in Chang (FOPP), but from a different person, providing independent confirmation.
 
 This book is like a condensed form of Chang. This pianist, piano teacher, and composer has done an excellent job of researching piano technique. He briefly covers HS and segmental practice, specifics on relaxation, need for musical play, memorization, and mental play. Excellent photos of finger/hand positions, and examples of what/how to perform exercises. Importance of extensor muscles (lifting fingers); accurate lifting of fingers (and pedals), exercises for lifting each finger. Gives the best description of the bones, tendons, and muscles of the finger/hand/arm and how/what motions are controlled by each. Detailed analysis of the advantages/disadvantages of small, medium, and large hands. His use of "Theorems and Proofs" is somewhat silly because piano practice is not math. This compact book is incomplete, missing items such as Thumb Over versus Thumb Under (he treats only TU), chord attack, arpeggios, etc., and there is no space to treat each topic adequately.
 
 .. _p246-1710:
 
-**Richard, Francois L.,**\ \ *Music in your head (Mental practice, how to memorize piano music)*\ , FLR Music Resources, Texas, 2009, 30P., no index or references. Recommended.
+**Richard, Francois L.,** *Music in your head (Mental practice, how to memorize piano music)*\ , FLR Music Resources, Texas, 2009, 30P., no index or references. Recommended.
 
-Mental Play, memorizing, ear training, chord progressions. Author is a pilot, aviation instructor, and pianist, living in the self-proclaimed Piano City, Fort Worth, TX, home of the Van Cliburn competitions. \ **This is the first book I have found on clear step-by-step instructions on using Mental Play to memorize.**\ Extremely brief, but concrete instructions with actual examples of music. Expensive: $23 for a 30 page paperback.
+Mental Play, memorizing, ear training, chord progressions. Author is a pilot, aviation instructor, and pianist, living in the self-proclaimed Piano City, Fort Worth, TX, home of the Van Cliburn competitions. **This is the first book I have found on clear step-by-step instructions on using Mental Play to memorize.** Extremely brief, but concrete instructions with actual examples of music. Expensive: $23 for a 30 page paperback.
 
 .. _p247-1712:
 
-**Richman, Howard,**\ \ *Super Sight-Reading Secrets*\ , 1986, 48P., no references. A MUST READ.
+**Richman, Howard,** *Super Sight-Reading Secrets*\ , 1986, 48P., no references. A MUST READ.
 
-**This is the best book on sight reading.**\ It contains all the fundamentals; they are described in complete detail, teaching us all the correct terminology and methodologies. It starts from how to read music, for the beginner, and advances logically all the way to advanced sight reading levels; it is especially helpful for the beginner. It is also concise, so you should read the whole book once before starting any actual drills/exercises. Starts with how to psychologically approach sight reading. Basic components of sight reading are Pitch, Rhythm, and Fingering. After an excellent introduction to music notations, appropriate drills are given. Then the sight reading process is broken down into its component steps of visual, neural, muscular, and aural processes that start with the music score and end up as music. This is followed by drills for learning "keyboard orientation" (finding the notes without looking at the keyboard) and "visual perception" (instantly recognizing what to play).
+**This is the best book on sight reading.** It contains all the fundamentals; they are described in complete detail, teaching us all the correct terminology and methodologies. It starts from how to read music, for the beginner, and advances logically all the way to advanced sight reading levels; it is especially helpful for the beginner. It is also concise, so you should read the whole book once before starting any actual drills/exercises. Starts with how to psychologically approach sight reading. Basic components of sight reading are Pitch, Rhythm, and Fingering. After an excellent introduction to music notations, appropriate drills are given. Then the sight reading process is broken down into its component steps of visual, neural, muscular, and aural processes that start with the music score and end up as music. This is followed by drills for learning "keyboard orientation" (finding the notes without looking at the keyboard) and "visual perception" (instantly recognizing what to play).
 
 Depending on the person, it may take from 3 months to 4 years to learn true sight reading; should practice every day. Finally, one page of ideas on advanced sight reading.
 
 .. _p247-1715:
 
-**Sabatella, Marc,**\ \ *A Whole Approach to Jazz Improvisation*\ , 85P., 1996, no references, but has a bibliography of fake books, jazz instructional books, and jazz history literature. This book can be browsed free at Jazz Primer: \ `A Jazz Improvisation Primer | The Outside Shore <http://www.outsideshore.com/music/a-jazz-improvisation-primer/>`__\ .
+**Sabatella, Marc,** *A Whole Approach to Jazz Improvisation*\ , 85P., 1996, no references, but has a bibliography of fake books, jazz instructional books, and jazz history literature. This book can be browsed free at Jazz Primer: `A Jazz Improvisation Primer | The Outside Shore <http://www.outsideshore.com/music/a-jazz-improvisation-primer/>`__ .
 
 This not a beginner's book. No actual music to play; discusses the language of jazz, understanding how jazz players play, and improvisation. Detailed definitions/discussions of chords, scales, and chord/scale relationships (swing, bebop, fusion, free improvisation, etc.) – these are the heart of jazz theory, performance, and history; they are also where students must spend the majority of their time. Suggests many names of jazz players that you should listen to ("selected discography"), and a list of 92 "jazz standards" (no music score) including blues, swing, rock, latin, ballad, and standard/modal jazz. Not a book for beginners.
 
 .. _p247-1717:
 
-**Sacks, Oliver,**\ \ *Musicophilia, Tales of Music and the Brain*\ , Vintage Books, Random House, NY, 2007, 425P., index, references (bibliography).
+**Sacks, Oliver,** *Musicophilia, Tales of Music and the Brain*\ , Vintage Books, Random House, NY, 2007, 425P., index, references (bibliography).
 
 A most comprehensive and detailed compendium of accounts of the relationship between brain (human behavior) and music, written by one of the foremost experts in this field. Although the book is not organized in a structured arrangement, the extensive index and detailed Table of Contents make it possible to locate most of what you want in this enormous assemblage of accounts, observations, and analyses. Because the subject matter is so complex and inadequately researched and understood, there are almost no theories that explain the observations or solutions to the problems. However, all the hypotheses, popular theories, and possible explanations are discussed, as well as flat statements to the effect that the phenomenon is not understood – something only the experts can tell us.
 
@@ -295,7 +295,7 @@ End.
 
 .. _p248-1732:
 
-**Sándor, György,**\ \ *On Piano Playing*\ , 1995, 240P, no references!
+**Sándor, György,** *On Piano Playing*\ , 1995, 240P, no references!
 
 Teaching lineage: Bartok-Kodaly-Sándor. A MUST READ, but Fink will give you similar information at lower cost.
 
@@ -305,13 +305,13 @@ Numerous examples on how to apply the principles of the book to compositions fro
 
 .. _p248-1736:
 
-**Scoggin, Nancy,**\ \ *Baron's AP Music Theory*\ with Audio Compact Discs, Barron's Education Series, NY, 2010, 648P., index, no references. Recommended
+**Scoggin, Nancy,** *Baron's AP Music Theory* with Audio Compact Discs, Barron's Education Series, NY, 2010, 648P., index, no references. Recommended
 
 An excellent, comprehensive starter book on music theory, composition.
 
 .. _p248-1738:
 
-**Sherman, Russell,**\ \ *Piano Pieces*\ , 1997, 244P., no references.
+**Sherman, Russell,** *Piano Pieces*\ , 1997, 244P., no references.
 
 Consists of five sections dealing with playing, teaching, cultural issues, musical scores, and "everything else". The contents are arranged in no particular order, with no real solutions or conclusions. Discusses the politics of art (music), opinions, judgments, and observations that pianists can relate with; whether non-pianists can understand these musings is questionable but will provide insight. Seating position, thumb serves as momentum balance. Fingers = troops, but body = supply line, support, carrier ship, and manufacturing. Fingers vs body = sales vs CEO; thus controlling fingers does not result in music. Easy pieces are valuable for learning to make music. What is the value of learning piano? It is not even a good career, financially. Should you slide the finger? What is involved in beauty or character of piano sound? How important are quality pianos and good tuners? Pros and cons of competitions (mostly cons): preparing for competitions is not making music and often becomes more like an athletic competition; is the stress and effort worth it?; judging is never perfect.
 
@@ -319,33 +319,33 @@ Deals with issues faced by pianists, teachers and parents; describes many of the
 
 .. _p249-1741:
 
-**Slenczynska, Ruth,**\ \ `Music at Your Fingertips <http://www.amazon.com/Music-At-Your-Fingertips-Amateur/dp/0306800349/ref=sr_1_1?ie=UTF8&qid=1413071089&sr=8-1&keywords=Slenczynska%252C+Ruth%252C+Music+at+Your+Fingertips>`__\ , Cornerstone Library, NY, 1976 (reprint of 1968 edition), 162P., no index or references.
+**Slenczynska, Ruth,** `Music at Your Fingertips <http://www.amazon.com/Music-At-Your-Fingertips-Amateur/dp/0306800349/ref=sr_1_1?ie=UTF8&qid=1413071089&sr=8-1&keywords=Slenczynska%252C+Ruth%252C+Music+at+Your+Fingertips>`__\ , Cornerstone Library, NY, 1976 (reprint of 1968 edition), 162P., no index or references.
 
 By today's standards this book is outdated although it contains a lot of useful information. Statements like "The point I'm trying to make is that the pianistic problem doesn't exist that cannot be solved by determined imagination. No individual, no book, has all the answers. Many of the most important solutions are in your heart, your hands." do not help the student, is typical of the "intuitive method", and reveals a sorry lack of pedagogical education. It is not a well organized textbook for learning piano, but a set of opinions and experiences of a world renowned concert pianist. Click on the title above and look up the Table of Contents. Even this Table of Contents is not a good guide to what is inside because she picks and chooses what she thinks are important according to older traditions that do not address the topics that most students need today. Although you may not be able to find what you want, reading the entire book and discarding what is obsolete will yield gems that confirm many accepted teachings, such as always playing with the lid open for a grand (P. 18) and "silent play" (P. 119), one way of practicing Mental Play. There are 9 pages of suggested repertoires of compositions, with each composition labeled from E (easy) to T(technical), discussions of suggested performance programs, and explanations of ornaments.
 
-**Stannard, Neil,**\ \ *Piano Technique Demystified, Insights into Problem Solving*\ , NoSuchThing Press, 2013, 120 P., no references or index, but has list of suggested reading books.
+**Stannard, Neil,** *Piano Technique Demystified, Insights into Problem Solving*\ , NoSuchThing Press, 2013, 120 P., no references or index, but has list of suggested reading books.
 
 The author tries to make this reading lighthearted; consequently, about a quarter of the book consists of remarks not directly relevant to the subject matter; P. 32-33 are good examples of this, but will not be reproduced here as it will take too much space. The Introduction basically says: "You need practice methods!" Also, "You can't learn to play the piano just from a book and you can't teach someone to play the piano without one".
 
 As befits a pianist/teacher familiar with the Taubman Method, he starts with explaining forearm rotation, but then proceeds to define movements such as shaping, grouping, in, out, over, under, etc., that have specific definitions that are initially difficult to grasp (impossible for beginners to reproduce, and not as all-important/effective as implied in this book – there are many other factors) which makes slogging through the pages mentally tiring and time consuming. Although most subjects of interest for solving problems (jumps, "Thumb Over" type play [P. 9], memorizing [P. 40], performance anxiety, relaxation, etc.,) are discussed, they are too brief and many essential practice methods are missing, such as the continuity rule, parallel sets, mental play, post practice improvement, etc.
 
-Most of these post-2010 publications are finally trying to emerge from the intuitive methods towards knowledge/methods based learning (but are not yet completely successful); examples: P. 38, Performance memory depends on hand memory, although other memories are also helpful (but these other methods are not fully explained); P. 26, the note just before the jump determines jump accuracy (but incomplete explanation of jumps); P. 38, memorize as much as possible (not quite there yet!), P. 43, Horowitz did not teach because he couldn't figure out how he learned [validates section on \ :ref:`(64) Why the Greatest Pianists Could Not Teach <sec-64>`\ ], P. 45, performance anxiety – "take with you the idea of the music" (i.e., mental play); P. 70-73, Hanon and Czerny are basically useless; P. 105, 50 pointers on how to practice mostly Bach (and a few Mozart) pieces; etc. Clearly, he knows what the solutions are, but can't spell them out in sufficient detail (which may be too difficult with such a relatively small book that covers as much material as he does).
+Most of these post-2010 publications are finally trying to emerge from the intuitive methods towards knowledge/methods based learning (but are not yet completely successful); examples: P. 38, Performance memory depends on hand memory, although other memories are also helpful (but these other methods are not fully explained); P. 26, the note just before the jump determines jump accuracy (but incomplete explanation of jumps); P. 38, memorize as much as possible (not quite there yet!), P. 43, Horowitz did not teach because he couldn't figure out how he learned [validates section on :ref:`(64) Why the Greatest Pianists Could Not Teach <sec-64>`\ ], P. 45, performance anxiety – "take with you the idea of the music" (i.e., mental play); P. 70-73, Hanon and Czerny are basically useless; P. 105, 50 pointers on how to practice mostly Bach (and a few Mozart) pieces; etc. Clearly, he knows what the solutions are, but can't spell them out in sufficient detail (which may be too difficult with such a relatively small book that covers as much material as he does).
 
 There are extensive examples of difficult fingerings that are fairly standard, mainly from Chopin, Beethoven, Mozart; he presents numerous examples from Bach, but does not mention the fact that most of the Bach examples he cites are for technique development of specific fingers and, therefore, fingerings should not be changed (from standard fingerings) to make them "easier" to play.
 
 For more details, go to Amazon and see the Table of Contents.
 
-**Suzuki, Shinichi (et al),**\ two books (there are more):
+**Suzuki, Shinichi (et al),** two books (there are more):
 
-\(1) \ *The Suzuki Concept: An Introduction to a Successful Method for Early Music Education*\ , 1973, 216P., no references, has large, excellent bibliography.
+\(1) *The Suzuki Concept: An Introduction to a Successful Method for Early Music Education*\ , 1973, 216P., no references, has large, excellent bibliography.
 
 Mostly for violin education starting at an early age. One small chapter (7 pages) on piano teaching methods.
 
-\(2) \ *How to Teach Suzuki Piano*\ , 1993, 21P., no references.
+\(2) *How to Teach Suzuki Piano*\ , 1993, 21P., no references.
 
 A brief, general outline of the Suzuki Piano methods. The methods described by Chang (FOPP) are in general agreement with the Suzuki methods. Let baby listen; no Beyer, Czerny, Hanon or etudes (even Chopin!); must perform; teachers must have uniform teaching methods and open discussions (research groups); balance memory and reading, but memorizing is more important. Teachers are given a small set of graded music on which to base their lessons. Suzuki is a centrally controlled teaching school; as such, it has many of the advantages of the faculties of music conservatories and colleges, but the academic level is, in general, lower. Suzuki teachers are one notch above the average private teacher because they must meet certain minimum standards. Describes many general approaches to teaching, but few specifics on how to practice piano for technique. Classic example of how an authoritarian system can eliminate bad teachers by imposing minimum standards, but good "Suzuki piano teachers" must find their own materials beyond the minimal standards that Suzuki provides.
 
-**Taylor, Harold ,**\ \ *The Pianist's Talent*\ , Kahn & Averill, London, reprint 2009, 112P., no index, bibliography (20 books).
+**Taylor, Harold ,** *The Pianist's Talent*\ , Kahn & Averill, London, reprint 2009, 112P., no index, bibliography (20 books).
 
 This book represents the "Alexander School of Piano" and makes fascinating reading for comparing it with other schools of piano pedagogy. I will highlight this comparison by comparing this book designated by (T) - for Taylor - with my book, designated (F) - for Fundamentals of Piano Practice. Before you read (T), you should read this review and (F); otherwise, you will miss a lot of information contained in (T) because unlike (F), (T) does not always define terms because (in my opinion) they are not totally understood or even definable -- that is the nature of the "artistic approach". The name of the term (such as mind/muscle co-ordination) or its use in context is supposed to serve as the definition, or, as in the case of "talent", it is discussed in an entire section without pinning it down to anything specific. Without reading (F), (T) can seem quite impressive because of its (unsubstantiated) promises and claims; however, armed with sufficient knowledge, (T) is at times a comedy of errors that can be easily exposed. Nonetheless, (T) is a time-tested, highly developed discipline and, where it is correct, it should agree with (F) if (F) is also correct, as we shall see.
 
@@ -363,13 +363,13 @@ So when it comes to valid specifics, (T) and (F) come to the same conclusions; t
 
 .. _p252-1762:
 
-**Taylor, Ronald,**\ \ *Franz Liszt, the Man and the Musician*\ , Universe Books, NY, 1986, 285P., bibliography, index.
+**Taylor, Ronald,** *Franz Liszt, the Man and the Musician*\ , Universe Books, NY, 1986, 285P., bibliography, index.
 
 Liszt's biography – another endless accounts of Liszt's numerous liaisons, none of whom he married (that produced at least 3 offspring). The list of famous musicians he met is astounding: Wagner, both Schumanns, Paganini, Chopin, Beethoven, Schubert (Walker claims Liszt never met him), Berlioz, Brahms, Salieri, etc., not to mention the equally famous writers, artists, etc., as also covered by Walker (no need to read both books – read Walker or this one). Distressingly little information on how Liszt learned to play. He disliked the curled finger position as producing dry sounds (P. 32) and used a flexible system in which the fingers changed to meet each requirement. Other teaching methods mentioned are the well known litany of pedagogical tools such as encouragement versus criticism, too much body or arm motion, etc., that do not address the specifics of technical play.
 
 .. _p252-1764:
 
-**Walker, Alan,**\ \ *Franz Liszt, The Virtuoso Years, 1811-1847*\ , 1983, 481P., references.
+**Walker, Alan,** *Franz Liszt, The Virtuoso Years, 1811-1847*\ , 1983, 481P., references.
 
 This is the first of 3 books; it covers the period from Liszt's birth until the time he decided to stop performing at age 36. The second book covers the years 1848-1861, when he mainly devoted himself to composing. The third book covers the years 1861-1886, his final years. I review only the first book here because that is where we should find the details of how he learned to play the piano.
 
@@ -389,7 +389,7 @@ The lack of piano technique methods in this review is typical of everything writ
 
 .. _p255-1773:
 
-**Weinreich, G.,**\ \ *The Coupled Motions of Piano Strings*\ , Scientific American, Jan., 1979, P. 118- 127.
+**Weinreich, G.,** *The Coupled Motions of Piano Strings*\ , Scientific American, Jan., 1979, P. 118- 127.
 
 This is a good article on motions of piano strings if you need to learn the basics (that can be found in textbooks). However, the article is poorly written and the experiments were not well conducted; but we should be cognizant of the limited resources that the author had. Even more advanced research had surely been conducted long before 1979 by piano manufacturers and acoustics scientists. I will discuss below some of the deficiencies in this article in the hope that the awareness of these deficiencies will enable the reader to glean more helpful information from this publication and avoid being misled.
 
@@ -407,19 +407,19 @@ Finally, all publications require references so that we can know what has or has
 
 Over-all, a poor piece of work.
 
-**Werner, Kenney,**\ \ *Effortless Mastery*\ , 191P., 1996, with meditation CD, references as footnotes and lots of suggested listening material.
+**Werner, Kenney,** *Effortless Mastery*\ , 191P., 1996, with meditation CD, references as footnotes and lots of suggested listening material.
 
 Mental/spiritual approach to making music; almost no descriptions of the mechanics of playing or how to practice. Detailed instructions on meditation. In the same category as Green and Gallwey, but a different approach. Written for jazz players, but applies to all pianists and other instrumentalists. The first half of book consists of discussions of dysfunctional practice, teaching, performances, etc.; the second half provides solutions, but they are the classic exhortations of "practice until you can play without thinking", and controlling playing through mental attitudes – if you want to see a caricature of the "intuitive method", this is it! This book is for those who believe meditation can solve problems without technical knowledge. However, there is little question that controlling the mind/body system is an important factor in successful musicianship.
 
 .. _p256-1784:
 
-**Whiteside, Abby,**\ \ *On Piano Playing*\ , two books in one, 1997, no references.
+**Whiteside, Abby,** *On Piano Playing*\ , two books in one, 1997, no references.
 
 This is a re-publication of Indispensables of Piano Playing (1955), and Mastering Chopin Etudes and Other Essays (1969).
 
 Teaching lineage: Ganz-Whiteside.
 
-**First book:**\ \ *Indispensables of Piano Playing*\ , 155P.
+**First book:** *Indispensables of Piano Playing*\ , 155P.
 
 Uses non-standard English, convoluted logic, biblical phraseology, long winded and repetitive.
 
@@ -433,7 +433,7 @@ The following is her attack on passing thumb-under for playing scales, excerpted
 
 "Passing. Here we are faced with a welter of stress in traditional teaching concerning the exact movements that should take place with finger and thumbs. . . . .If I could blast these concepts right out of existence I would not hesitate to do so. That is how faulty and pernicious I think they are. They can literally cripple a pianist . . . . . If it (playing perfect scales) seems quite hopelessly impossible and you have no glimmer of an idea as to how it can be accomplished, then you are trying with a coordination which actually makes a scale an impossible feat. It means thumb snapping under the palm and reaching for position; and fingers trying to reach over the thumb and seeking a legato key connection. It doesn't matter if the performer achieving the swift and beautiful scales and arpeggios tells you he does just that (thumb under) -- it isn't true. No suggestion is meant that he is lying, but simply that he was successful in discarding the coordination that he was taught when the occasion arose which made it inadequate . . . . They (thumb under players) have to be re-educated physically to a new pattern of coordination; and that re-education can mean a period of wretched misery to them. . . . . . Action (for thumb over passing) can be taken through the shoulder joint in any direction. The top arm can move so that the elbow end of the humerus can describe a segment of a circle, up or down, in and out, back and forth, or around and about . . (etc., an entire page of this type of instruction on how to play thumb over, then). . . . .With control from center the entire coordination operates to make it easy to have a finger available at the moment it is needed . . . . The best proof of this statement is a beautiful scale or arpeggio played with complete disregard for any conventional fingering. This often happens with a gifted, untaught pianist . . . . For passing (thumb over), the top arm acts as fulcrum for all the "other techniques" involving the forearm and hand; flexion and extension at elbow, rotary action, and lateral hand action at wrist, and last and least, lateral action of fingers and thumb. . . . . Between rotary action and alternating action, passing is made as easy as it looks when the expert does it."
 
-**Second book:**\ \ *Mastering the Chopin Etudes and Other Essays*\ , 206P., no references. Compendium of edited Whiteside manuscripts; much more readable because they were edited by her students, and contains most of the ideas of the first book, based on playing the Chopin etudes which were chosen for their unequaled musical content as much as for their technical challenge. This is like a catechism to the above bible; may be a good idea to read this book before reading the first book. Describes outlining in some detail: P. 54-61 basic description, and P. 191-193 basic definition, with more examples on P. 105-107 and P. 193-196. Although outlining can be used to overcome technical difficulties, it is more valuable for learning, or learning to play, the musical concept of the composition.
+**Second book:** *Mastering the Chopin Etudes and Other Essays*\ , 206P., no references. Compendium of edited Whiteside manuscripts; much more readable because they were edited by her students, and contains most of the ideas of the first book, based on playing the Chopin etudes which were chosen for their unequaled musical content as much as for their technical challenge. This is like a catechism to the above bible; may be a good idea to read this book before reading the first book. Describes outlining in some detail: P. 54-61 basic description, and P. 191-193 basic definition, with more examples on P. 105-107 and P. 193-196. Although outlining can be used to overcome technical difficulties, it is more valuable for learning, or learning to play, the musical concept of the composition.
 
 These two books are a diamond mine of practical ideas; but like a diamond mine, you must dig deep and you never know where it's buried. The use of the Chopin Etudes here turns out not to be a random pick; most of Whiteside's basic tenets were already taught by Chopin (see Eigeldinger); however, Eigeldinger's book was written long after Whiteside's book and she was probably unaware of many of Chopin's methods. It's not a mystery that two teachers found the same methods — if they are correct, they should be the same.
 

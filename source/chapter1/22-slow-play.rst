@@ -3,7 +3,7 @@
 (22) Slow Play
 ==============
 
-**Slow play**\ can waste a lot of time; if you play twice as fast, you practice twice as often, so why practice something you don't need at full speed? To make slow play pay off, combine many objectives into each slow practice:
+**Slow play** can waste a lot of time; if you play twice as fast, you practice twice as often, so why practice something you don't need at full speed? To make slow play pay off, combine many objectives into each slow practice:
 
 \(1) Slow play is beneficial to good technique, especially for practicing relaxation and correct keystroke [\ :ref:`(11) Basic Key Stroke; Legato, Staccato <sec-11>`\ ].
 
@@ -15,7 +15,7 @@
 
 \(5) Practice the ability to detach yourself from the music, and mentally wander around and multi-task, such as looking around or talking to someone.
 
-\(6) Always end a practice session with slow play. Repeat: \ **the last run-through of any practice session should be slow**\ , especially when practicing for speed, memory, or performance preparation [\ :ref:`(47) Performance Preparation, Videotaping <sec-47>`\ ]. Though one of the simplest, this is one of the most important rules of piano practice.
+\(6) Always end a practice session with slow play. Repeat: **the last run-through of any practice session should be slow**\ , especially when practicing for speed, memory, or performance preparation [\ :ref:`(47) Performance Preparation, Videotaping <sec-47>`\ ]. Though one of the simplest, this is one of the most important rules of piano practice.
 
 Suppose you are practicing a Parallel Set, speeding it up, having repeated it 20 times, and want to switch hands. Play it once or twice at slow speed before switching. If you just played one of your favorite pieces at full speed and you want to preserve it in perfect condition, play the entire piece slowly before going on to something else. Always play the recital pieces slowly after practicing them, especially during the week before the recital. After a recital, if you need to play the same pieces again soon, play them slowly at least once as soon as possible. Apply this rule all the time, not only before recitals, because its cumulative benefits over years are enormous.
 

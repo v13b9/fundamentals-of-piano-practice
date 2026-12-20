@@ -11,6 +11,12 @@ and improves on the PDF with:
 * One page per section, mobile-friendly HTML
 * ePub for e-readers, with a cover and a three-level table of contents
 
+## Downloads
+
+* [Online Book](https://v13b9.github.io/fundamentals-of-piano-practice/)
+* [ePub and PDF](https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest)
+  (each release attaches both)
+
 I am not the author of this book. Please consider supporting Chuan C. Chang
 by buying the [paperback](https://www.amazon.com/dp/1523287225) or
 [Kindle edition](https://www.amazon.com/dp/B01BI1P07W).
@@ -29,14 +35,28 @@ conversion fix is made once in the script rather than in 90 files.
 
 ## Building
 
-Needs [uv](https://docs.astral.sh/uv/).
+Needs [uv](https://docs.astral.sh/uv/); `make pdf` also needs XeLaTeX (TeX Live).
 
 ```sh
-uv sync
-uv run python tools/convert.py pdf/FOPP3_2Single.pdf source   # regenerate the text
-uv run sphinx-build -W -b html source _build/html
-uv run sphinx-build -W -b epub source _build/epub
-uv run python tools/verify.py pdf/FOPP3_2Single.pdf _build/epub/FundamentalsofPianoPractice.epub
+make html     # _build/html
+make epub     # _build/epub
+make pdf      # _build/latex
+make source   # regenerate source/ from the PDF
+make check    # lint, regenerate-and-compare, build, word check
 ```
 
-`.readthedocs.yaml` builds HTML, ePub and PDF on Read the Docs.
+GitHub Actions runs `make check` on every pull request, publishes the HTML
+to GitHub Pages from `main`, and builds the ePub and PDF for each `v*` tag as
+a release. `.readthedocs.yaml` is there too, for a Read the Docs site.
+
+## Contributing
+
+Spotted a formatting problem? Most come from the conversion, so the fix
+belongs in `tools/convert.py`; run `make source` and commit the regenerated
+files with it. `index.rst`, `about.rst`, `conf.py` and the CSS are
+hand-written.
+
+## License
+
+The book is © 2016 Chuan C. Chang, copy permitted if authorship is
+included. The conversion tools and build files are MIT; see `LICENSE`.

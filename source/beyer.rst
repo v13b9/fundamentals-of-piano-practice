@@ -5,10 +5,12 @@
 
 Useful for practicing Absolute Pitch [\ :ref:`(17) Absolute & Relative Pitch <sec-17>`\ ] and Mental Play [\ :ref:`(15) Mental Play (MP) <sec-15>`\ ]; use right hand melodies.
 
+.. rubric:: Beyer
+
 .. image:: /_static/img/p260-11.png
-   :width: 100%
+   :width: 85%
    :alt: Figure
 
 .. image:: /_static/img/p261-12.png
-   :width: 100%
+   :width: 88%
    :alt: Figure

@@ -3,8 +3,8 @@
 project = "Fundamentals of Piano Practice"
 author = "Chuan C. Chang"
 copyright = "2016, Chuan C. Chang. Copy permitted if authorship, Chuan C. Chang, is included"
-version = "3rd edition"
-release = "3rd edition (July 28, 2016)"
+version = "Third Edition"
+release = "Third Edition"
 language = "en"
 
 root_doc = "index"
@@ -22,7 +22,15 @@ html_theme_options = {"navigation_depth": 3}
 latex_documents = [
     ("index", "FundamentalsofPianoPractice.tex", "Fundamentals of Piano Practice", "Chuan C. Chang", "manual"),
 ]
-latex_elements = {"papersize": "letterpaper"}
+latex_engine = "xelatex"
+latex_use_xindy = False
+latex_elements = {
+    "papersize": "letterpaper",
+    "releasename": "",
+    # Times-like, as in the author's PDF; loaded by file name so no system fonts are needed
+    "fontpkg": r"""\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular,
+  BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]""",
+}
 
 epub_title = "Fundamentals of Piano Practice, Third Edition"
 epub_author = "Chuan C. Chang"

@@ -11,7 +11,7 @@ I made discoveries and generated new ideas while writing this book that are not 
 
 \3. Hypothesis: Memory resides in a memory field and recall is mediated by the overlap of memory fields similarly to quantum mechanical probabilities calculated from the overlap of wave functions. We don't lose memory, we just can't recall them [\ :ref:`(16) Human Memory Function <sec-16>`\ ].
 
-\4. The concept of Parallel Sets is generalized and catalogued; they are methods for solving technical problems \ *and*\ diagnostic tools for finding them [\ :ref:`(9) Parallel Sets (PSs), Conjunctions, Cycling <sec-9>`\ ].
+\4. The concept of Parallel Sets is generalized and catalogued; they are methods for solving technical problems *and* diagnostic tools for finding them [\ :ref:`(9) Parallel Sets (PSs), Conjunctions, Cycling <sec-9>`\ ].
 
 \5. Bach's Inventions are based on Parallel Sets and contain lessons on practice methods []\ :ref:`(53) Bach Used Parallel Sets to Compose His Inventions <sec-53>`\ .
 
