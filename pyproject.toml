@@ -1,0 +1,24 @@
+[project]
+name = "piano-fundamentals-3e"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "sphinx>=9.2.0",
+    "sphinx-rtd-theme>=3.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "pymupdf>=2.3",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ANN"]
+
+[tool.ty.terminal]
+error-on-warning = true

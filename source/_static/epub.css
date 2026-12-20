@@ -1,0 +1,4 @@
+/* Let e-readers pick the font and size; keep images inside the page. */
+body { font-family: serif; }
+p { text-align: justify; hyphens: auto; }
+img { max-width: 100%; height: auto; }
