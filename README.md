@@ -14,8 +14,8 @@ and improves on the PDF with:
 ## Downloads
 
 * [Online Book](https://v13b9.github.io/fundamentals-of-piano-practice/)
-* [ePub and PDF](https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest)
-  (each release attaches both)
+* [ePub Download](https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest/download/Fundamentals-of-Piano-Practice-3rd-edition.epub)
+* [PDF Download](https://github.com/v13b9/fundamentals-of-piano-practice/releases/latest/download/Fundamentals-of-Piano-Practice-3rd-edition.pdf)
 
 I am not the author of this book. Please consider supporting Chuan C. Chang
 by buying the [paperback](https://www.amazon.com/dp/1523287225) or
