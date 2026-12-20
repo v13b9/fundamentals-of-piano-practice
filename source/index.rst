@@ -35,7 +35,3 @@ or as
    beyer
    about-the-author
    back-cover
-
-.. only:: builder_html
-
-   * :ref:`search`
