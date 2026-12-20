@@ -26,12 +26,11 @@ is included.
 
 ## How it is made
 
-Unlike the 2nd-edition project, which was copied over by hand, the text here
-is generated from the author's free PDF (`pdf/FOPP3_2Single.pdf`) by
-`tools/convert.py`, which reads the PDF's fonts, layout and links. So the
-whole book is here, with the author's wording, numbering and emphasis, and a
-conversion fix is made once in the script rather than in 90 files.
-`tools/verify.py` checks that the ePub holds every word of the PDF.
+The text is generated from the author's free PDF (`pdf/FOPP3_2Single.pdf`)
+by `tools/convert.py`, which reads the PDF's fonts, layout and links, so the
+whole book is here with the author's wording, numbering and emphasis.
+`tools/verify.py` checks the built ePub against the PDF: every word present,
+words in the same order, bold and italic kept, and all sections and images.
 
 ## Building
 
@@ -42,12 +41,12 @@ make html     # _build/html
 make epub     # _build/epub
 make pdf      # _build/latex
 make source   # regenerate source/ from the PDF
-make check    # lint, regenerate-and-compare, build, word check
+make check    # lint, regenerate-and-compare, build, compare with the PDF
 ```
 
-GitHub Actions runs `make check` on every pull request, publishes the HTML
-to GitHub Pages from `main`, and builds the ePub and PDF for each `v*` tag as
-a release. `.readthedocs.yaml` is there too, for a Read the Docs site.
+GitHub Actions runs `make check` and epubcheck on every pull request,
+publishes the HTML to GitHub Pages from `main`, and attaches the ePub and PDF
+to a release for each `v*` tag.
 
 ## Contributing
 
